@@ -1,0 +1,47 @@
+.profile-box {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #ddd;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.profile-details {
+    flex: 1;
+}
+
+.profile-actions {
+    display: flex;
+    gap: 15px;
+}
+
+.btn-edit,
+.btn-reset {
+    padding: 10px 22px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-edit {
+    background: #2196f3;
+    color: white;
+}
+
+.btn-reset {
+    background: #ccc;
+    color: #000;
+}
+
+.btn-submit {
+    background: #000;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+}
